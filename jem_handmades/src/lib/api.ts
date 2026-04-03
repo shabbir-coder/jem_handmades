@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 // ─── src/lib/api.ts ───────────────────────────────────────────────
 // All API calls to JEM backend
 
